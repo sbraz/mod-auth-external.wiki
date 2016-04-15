@@ -54,7 +54,7 @@ Save your work.  Also save some whales.
 
 ### Step 7: ###
 
-Compile and configure mod\_authnz\_external as described on the [Installation](Installation.md) and [Configuration](Configuration.md) pages.
+Compile and configure mod\_authnz\_external as described on the [Installation](Installation) and [Configuration](Configuration) pages.
 
 The AddExternalAuth command in your httpd.conf file might look something like
 ```

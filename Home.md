@@ -27,7 +27,7 @@ The obvious disadvantage of using <code>mod_auth*_external</code> is that each a
 <tr><td> Apache 2.2 </td><td> mod_authnz_external 3.1.x or 3.2.x </td></tr>
 <tr><td> Apache 2.4 </td><td> mod_authnz_external 3.3.x </td></tr></tbody></table>
 
-The addition of "<code>nz</code>" to the module name in recent releases reflects the fact that the module has been redesigned to fit into the [new authentication architecture](AuthNZ.md) introduced by Apache, in which top level authentication modules named <code>mod_auth_basic</code> and <code>mod_auth_digest</code> call lower level modules with names like <code>mod_authn_file</code> and <code>mod_authn_dbm</code>.<br>
+The addition of "<code>nz</code>" to the module name in recent releases reflects the fact that the module has been redesigned to fit into the [new authentication architecture](AuthNZ) introduced by Apache, in which top level authentication modules named <code>mod_auth_basic</code> and <code>mod_auth_digest</code> call lower level modules with names like <code>mod_authn_file</code> and <code>mod_authn_dbm</code>.<br>
 <br>
 <h3>Windows, OS2, Netware, etc</h3>
 Version 3.2.0 of <code>mod_authnz_external</code> was redesigned to avoid all unix system calls and work entirely through the Apache API.  In theory it should now work on any operating system supported by Apache, including Windows.  However, I do not know that anyone has tried this.  If you experiment with this, please let us know the results.<br>
@@ -41,16 +41,16 @@ Older versions of <code>mod_auth_external</code> would by default pass logins an
 People using <code>mod_auth*_external</code> with pwauth to authenticate from system password databases should be aware of the innate [security risks](http://code.google.com/p/pwauth/wiki/Risks) involved in doing this.<br>
 <br>
 <h2>Wiki Pages</h2>
-<ul><li>[List of Available Authenticators](AuthList.md)
-</li><li>[Historical License and Version Notes](HistoryNotes.md)
-</li><li>[A Brief Explanation of the Apache Authn/z Architecture](AuthNZ.md)
-</li><li>[Links to Related Software](Links.md)
-</li><li>[Ideas for Future Improvements to Mod_authnz_external](FutureFeatures.md)</li></ul>
+<ul><li>[List of Available Authenticators](AuthList)
+</li><li>[Historical License and Version Notes](HistoryNotes)
+</li><li>[A Brief Explanation of the Apache Authn/z Architecture](AuthNZ)
+</li><li>[Links to Related Software](Links)
+</li><li>[Ideas for Future Improvements to Mod_authnz_external](FutureFeatures)</li></ul>
 
-<ul><li>[How to Install the Module into Apache](Installation.md)
-</li><li>[How to Configure External Authenticators and Group Checkers](Configuration.md)
-</li><li>[How to Write an External Authenticator or Group Checker](AuthHowTo.md)
-</li><li>[How to Write an Internal Authentication Function](HardCode.md)
-</li><li>[Upgrading from Mod_auth_external to Mod_authnz_external](UpgradeToNZ.md)</li></ul>
+<ul><li>[How to Install the Module into Apache](Installation)
+</li><li>[How to Configure External Authenticators and Group Checkers](Configuration)
+</li><li>[How to Write an External Authenticator or Group Checker](AuthHowTo)
+</li><li>[How to Write an Internal Authentication Function](HardCode)
+</li><li>[Upgrading from Mod_auth_external to Mod_authnz_external](UpgradeToNZ)</li></ul>
 
-<ul><li>[Unix Group Checking with the Mod_authz_unixgroup Module](ModAuthzUnixGroup.md)</li></ul>
+<ul><li>[Unix Group Checking with the Mod_authz_unixgroup Module](ModAuthzUnixGroup)</li></ul>

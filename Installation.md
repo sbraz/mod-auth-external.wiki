@@ -17,9 +17,9 @@ Before installing, note the following:
 
 > It should be noted that it is still possible to use older-style independent authentication modules in Apache 2.2, and `mod_auth_external-2.2.x` can be made to work with only a little difficulty arising from `mod_auth_basic`'s reluctance to be turned off.  See the `mod_auth_external INSTALL` document for information on using it with Apache 2.2.    Do not, however, install both mod\_auth\_external and mod\_authnz\_external in your httpd.  I don't know what exactly would happen, but it won't be good.
 
-  * If you are upgrading from `mod_auth_external` to `mod_authnz_external` read the [Upgrading to Mod\_authnz\_external](UpgradeToNZ.md) page.
+  * If you are upgrading from `mod_auth_external` to `mod_authnz_external` read the [Upgrading to Mod\_authnz\_external](UpgradeToNZ) page.
 
-  * If you want to use `mod_authnz_external` with a hard-coded internal authentication function rather than with an external authenticator, then follow the [Hard Code Installation instructions](HardCode.md) before follow the instructions on this page.
+  * If you want to use `mod_authnz_external` with a hard-coded internal authentication function rather than with an external authenticator, then follow the [Hard Code Installation instructions](HardCode) before follow the instructions on this page.
 
   * Starting with version 3.2.x, mod\_authnz\_external is designed to work on any platform supported by Apache.  Previous versions were Unix-only.  So mod\_authnz\_external might work on Windows, but the author doesn't really do Windows development and doesn't even own a Windows C compiler.  So it has not been tested at all, no pre-compiled Windows code is available, and there are no installation instructions for non-Unix platforms.  If you figure any of this out, please consider contributing your findings.
 

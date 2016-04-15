@@ -1,4 +1,4 @@
-Here are some relevant links.  See also the [list of available external authenticators](AuthList.md):
+Here are some relevant links.  See also the [list of available external authenticators](AuthList):
 
 ## Other Software ##
 

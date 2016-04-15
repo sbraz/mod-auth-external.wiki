@@ -1,4 +1,4 @@
-If you are upgrading from `mod_auth_external` to `mod_authnz_external` then it may help to start by reading the page describing the [Apache Authn/z Architecture](AuthNZ.md).
+If you are upgrading from `mod_auth_external` to `mod_authnz_external` then it may help to start by reading the page describing the [Apache Authn/z Architecture](AuthNZ).
 
 After that:
 <ol>
@@ -7,7 +7,7 @@ Make sure <code>mod_auth_external</code> is no longer being loaded.  You cannot 
 </li>
 
 <li>
-Install <code>mod_authnz_external</code> as described on the [Installation](Installation.md) page.<br>
+Install <code>mod_authnz_external</code> as described on the [Installation](Installation) page.<br>
 </li>
 
 <li>

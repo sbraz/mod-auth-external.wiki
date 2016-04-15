@@ -39,8 +39,8 @@ It will come as no surprise that this module works only on Unix systems. It shou
 <br>
 <h2>Installation and Configuration</h2>
 
-To install the module in Apache, you follow pretty much the [same procedure](Installation.md) as for <code>mod_auth_external</code>.<br>
+To install the module in Apache, you follow pretty much the [same procedure](Installation) as for <code>mod_auth_external</code>.<br>
 <br>
 The configuration commands for mod_authz_unixgroup are entirely different depending on whether you are using Apache 2.2 or Apache 2.4.  Choose your poison:<br>
-<ul><li>[Apache 2.2 Configuration](ModAuthzUnixGroup22.md)
-</li><li>[Apache 2.4 Configuration](ModAuthzUnixGroup24.md)
+<ul><li>[Apache 2.2 Configuration](ModAuthzUnixGroup22)
+</li><li>[Apache 2.4 Configuration](ModAuthzUnixGroup24)

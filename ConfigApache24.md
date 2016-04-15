@@ -280,4 +280,4 @@ Some of the directives mentioned above used to have different names. The old nam
 
 > `AuthExternalGroupsAtOnce`      equals   `GroupExternalManyAtOnce`
 
-**Return to step (5) on the [Installation](Installation.md) page for the rest of the setup procedure.**
+**Return to step (5) on the [Installation](Installation) page for the rest of the setup procedure.**
