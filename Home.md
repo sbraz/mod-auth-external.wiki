@@ -53,4 +53,4 @@ People using <code>mod_auth*_external</code> with pwauth to authenticate from sy
 </li><li>[How to Write an Internal Authentication Function](HardCode.md)
 </li><li>[Upgrading from Mod_auth_external to Mod_authnz_external](UpgradeToNZ.md)</li></ul>
 
-<ul><li>[Unix Group Checking with the Mod_authz_unixgroup Module](ModAuthzUnixGroup.md)
+<ul><li>[Unix Group Checking with the Mod_authz_unixgroup Module](ModAuthzUnixGroup.md)</li></ul>
