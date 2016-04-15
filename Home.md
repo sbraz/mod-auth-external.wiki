@@ -41,16 +41,19 @@ Older versions of <code>mod_auth_external</code> would by default pass logins an
 People using <code>mod_auth*_external</code> with pwauth to authenticate from system password databases should be aware of the innate [security risks](http://code.google.com/p/pwauth/wiki/Risks) involved in doing this.<br>
 <br>
 <h2>Wiki Pages</h2>
-<ul><li>[List of Available Authenticators](AuthList)
-</li><li>[Historical License and Version Notes](HistoryNotes)
-</li><li>[A Brief Explanation of the Apache Authn/z Architecture](AuthNZ)
-</li><li>[Links to Related Software](Links)
-</li><li>[Ideas for Future Improvements to Mod_authnz_external](FutureFeatures)</li></ul>
+<ul><li> [List of Available Authenticators](AuthList)
+</li><li> [Historical License and Version Notes](HistoryNotes)
+</li><li> [A Brief Explanation of the Apache Authn/z Architecture](AuthNZ)
+</li><li> [Links to Related Software](Links)
+</li><li> [Ideas for Future Improvements to Mod_authnz_external](FutureFeatures)
+</li></ul>
 
-<ul><li>[How to Install the Module into Apache](Installation)
-</li><li>[How to Configure External Authenticators and Group Checkers](Configuration)
-</li><li>[How to Write an External Authenticator or Group Checker](AuthHowTo)
-</li><li>[How to Write an Internal Authentication Function](HardCode)
-</li><li>[Upgrading from Mod_auth_external to Mod_authnz_external](UpgradeToNZ)</li></ul>
+<ul><li> [How to Install the Module into Apache](Installation)
+</li><li> [How to Configure External Authenticators and Group Checkers](Configuration)
+</li><li> [How to Write an External Authenticator or Group Checker](AuthHowTo)
+</li><li> [How to Write an Internal Authentication Function](HardCode)
+</li><li> [Upgrading from Mod_auth_external to Mod_authnz_external](UpgradeToNZ)
+</li></ul>
 
-<ul><li>[Unix Group Checking with the Mod_authz_unixgroup Module](ModAuthzUnixGroup)</li></ul>
+<ul><li> [Unix Group Checking with the Mod_authz_unixgroup Module](ModAuthzUnixGroup)
+</li></ul>
