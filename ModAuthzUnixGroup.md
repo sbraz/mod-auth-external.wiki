@@ -1,11 +1,11 @@
 # Mod\_authz\_unixgroup #
 
 **Author and Maintainer:** Jan Wolter [email](http://www.unixpapa.com/white.cgi)<br>
-<b>Mailing List:</b> <a href='http://groups.google.com/group/mod_auth_external'>mod_auth_external@googlegroups.com</a>
+<b>Mailing List:</b> [mod_auth_external@googlegroups.com](http://groups.google.com/group/mod_auth_external)
 
 <h2>Introduction:</h2>
 
-<code>Mod_Authz_Unixgroup</code> is a unix group access control module for Apache 2.1 and later. If you are having users authenticate with real Unix login ID over the net, using something like my <a href='http://code.google.com/p/mod-auth-external'>mod_authnz_external</a> / <a href='http://code.google.com/p/pwauth'>pwauth\</a> combination, and you want to do access control based on unix group membership, then <code>mod_authz_unixgroup</code> is exactly what you need.<br>
+<code>Mod_Authz_Unixgroup</code> is a unix group access control module for Apache 2.1 and later. If you are having users authenticate with real Unix login ID over the net, using something like my [mod_authnz_external](http://code.google.com/p/mod-auth-external) / [pwauth\](http://code.google.com/p/pwauth) combination, and you want to do access control based on unix group membership, then <code>mod_authz_unixgroup</code> is exactly what you need.<br>
 <br>
 There are different versions of mod_authz_unixgroup for different Apache releases:<br>
 <br>
@@ -39,8 +39,8 @@ It will come as no surprise that this module works only on Unix systems. It shou
 <br>
 <h2>Installation and Configuration</h2>
 
-To install the module in Apache, you follow pretty much the <a href='Installation.md'>same procedure</a> as for <code>mod_auth_external</code>.<br>
+To install the module in Apache, you follow pretty much the [same procedure](Installation.md) as for <code>mod_auth_external</code>.<br>
 <br>
 The configuration commands for mod_authz_unixgroup are entirely different depending on whether you are using Apache 2.2 or Apache 2.4.  Choose your poison:<br>
-<ul><li><a href='ModAuthzUnixGroup22.md'>Apache 2.2 Configuration</a>
-</li><li><a href='ModAuthzUnixGroup24.md'>Apache 2.4 Configuration</a>
+<ul><li>[Apache 2.2 Configuration](ModAuthzUnixGroup22.md)
+</li><li>[Apache 2.4 Configuration](ModAuthzUnixGroup24.md)

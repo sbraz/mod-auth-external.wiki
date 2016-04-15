@@ -7,7 +7,7 @@ Make sure <code>mod_auth_external</code> is no longer being loaded.  You cannot 
 </li>
 
 <li>
-Install <code>mod_authnz_external</code> as described on the <a href='Installation.md'>Installation</a> page.<br>
+Install <code>mod_authnz_external</code> as described on the [Installation](Installation.md) page.<br>
 </li>
 
 <li>
