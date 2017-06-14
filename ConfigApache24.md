@@ -76,6 +76,7 @@ SetExternalAuthMethod <keyword> <method>
 `<keyword>` is some name you choose to identify the authenticator.  You can configure multiple different external authenticators by using different keywords for them.
 
 `<method>` defines how the login and password are passed to the external authenticator.  The possible values are:
+
 | `pipe` | read newline-terminated strings from stdin.  (default) |
 |:-------|:-------------------------------------------------------|
 | `environment` | get args from environment variables.                   |
